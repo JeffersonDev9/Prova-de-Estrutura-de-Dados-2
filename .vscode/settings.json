@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "ostream": "cpp",
+        "iostream": "cpp"
+    },
+    "C_Cpp.default.compilerPath": "C:/TDM-GCC-64/bin/g++.exe"
+}
